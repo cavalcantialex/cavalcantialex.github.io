@@ -1,0 +1,5 @@
+---
+title: "Happy to attend the <a href='https://gradelinstituteofcharity.co.uk/'>Gradel Institute of Charity</a> Workshop."
+date: 2026-08-09
+type: note
+---
